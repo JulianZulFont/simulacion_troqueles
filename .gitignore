@@ -1,0 +1,17 @@
+# Entornos virtuales
+env/
+venv/
+.venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Variables privadas
+.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
